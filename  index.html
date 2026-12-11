@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ff65d8">
+<title>MY Y2K HEALTH CLUB</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap');
+:root{--pink:#ff65d8;--hot:#ff35bd;--aqua:#55f4ec;--purple:#a88bff;--yellow:#fff27a;--ink:#33233c;--paper:#fff8ff}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:'Zen Maru Gothic',sans-serif;background-color:#ffb5ec;background-image:radial-gradient(#fff 1.3px,transparent 1.3px),linear-gradient(135deg,#ff9be4,#8ff9f1 52%,#d8b4ff);background-size:18px 18px,100% 100%;min-height:100vh}
+.wrap{max-width:760px;margin:auto;padding:18px 14px 50px}
+header{border:3px solid white;border-radius:28px;padding:20px 18px;text-align:center;background:linear-gradient(120deg,#ff65d8dd,#8ef7f0ee);box-shadow:0 7px 0 #b94baf,0 12px 25px #8d3b9a55;position:relative;overflow:hidden}
+header:before,header:after{content:"✦　♡　✧　☆　♡　✦";position:absolute;color:#fff;font-size:20px;opacity:.9;top:9px;left:8px}header:after{left:auto;right:8px}
+.kicker{font-family:'DotGothic16';letter-spacing:3px;font-size:11px;margin:12px 0 4px}
+h1{font-size:clamp(25px,7vw,43px);line-height:1.15;margin:8px 0;color:white;text-shadow:3px 3px 0 #d536ad,-1px -1px 0 #d536ad}
+.subtitle{font-size:12px;font-weight:700;color:#5e3974}
+.title-edit{display:flex;gap:8px;margin-top:14px}.title-edit input{min-width:0;flex:1}
+input,textarea,select{font:inherit;border:2px solid #f2a2e3;border-radius:14px;background:#fff;padding:10px;color:var(--ink);width:100%;outline:none}
+button{font:inherit;border:0;border-radius:14px;padding:10px 14px;background:var(--ink);color:white;font-weight:900;cursor:pointer;box-shadow:0 3px 0 #160e1c}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 #160e1c}
+.pill{display:inline-block;background:white;border:2px solid #fff;border-radius:99px;padding:5px 11px;font-size:11px;font-weight:900;color:#a33b9b;margin:3px}
+.card{background:#fff9ffed;border:3px solid white;border-radius:23px;padding:16px;margin-top:15px;box-shadow:0 5px 0 #db80c9,0 9px 18px #853d8a25}
+h2{font-size:18px;margin:0 0 12px;color:#a42b91}h2 span{font-size:20px;margin-right:6px}
+.small{font-size:12px;color:#765b79;line-height:1.65}.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.check{display:flex;align-items:center;gap:9px;background:white;border:2px dashed #f5a4df;border-radius:15px;padding:11px;font-size:13px;font-weight:700}.check input{width:19px;height:19px;accent-color:#f34bc4}
+.progress{height:13px;border-radius:99px;background:#f5d4ed;overflow:hidden;margin:10px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--aqua));border-radius:99px;transition:width .2s}
+.meal{border:2px solid #f5c1e9;border-radius:16px;padding:11px;background:#fff;margin:8px 0}.meal b{color:#b13b9d}.meal p{font-size:12px;margin:4px 0 0;line-height:1.55}
+.routine-row{display:grid;grid-template-columns:75px 1fr;gap:9px;align-items:center;margin:8px 0}.time{background:#e5fffc;border-radius:12px;padding:9px;text-align:center;font-weight:900;font-size:12px;color:#287e7b}
+textarea{min-height:82px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+footer{text-align:center;font-size:11px;color:#704d75;padding:20px 5px}
+@media(max-width:440px){.grid{grid-template-columns:1fr 1fr}.card{padding:13px}.title-edit{flex-direction:column}}
+
+/* DREAMY FADED RETRO THEME */
+:root{
+  --pink:#e9b9d7;--hot:#c98dbd;--aqua:#b9e5e8;--purple:#c9c1e8;
+  --yellow:#f5edc8;--ink:#55516b;--paper:#fbf8fb;
+}
+body{
+  color:#5c5870;
+  background-color:#d9d5eb;
+  background-image:
+    radial-gradient(ellipse at 18% 18%,rgba(255,218,235,.78),transparent 35%),
+    radial-gradient(ellipse at 82% 28%,rgba(187,235,239,.72),transparent 38%),
+    radial-gradient(ellipse at 50% 85%,rgba(225,211,244,.8),transparent 42%),
+    radial-gradient(rgba(255,255,255,.55) .8px,transparent .8px),
+    linear-gradient(145deg,#d7d2eb,#e9d9e9 48%,#cce5e8);
+  background-size:auto,auto,auto,17px 17px,cover;
+  background-attachment:fixed;
+}
+.wrap{max-width:780px;padding-top:22px}
+header{
+  border:1px solid rgba(255,255,255,.95);
+  border-radius:7px;
+  padding:28px 18px 24px;
+  background:
+    radial-gradient(ellipse at 20% 20%,rgba(255,255,255,.72),transparent 42%),
+    radial-gradient(ellipse at 80% 75%,rgba(255,210,235,.48),transparent 44%),
+    linear-gradient(120deg,rgba(192,226,232,.88),rgba(246,218,235,.88),rgba(213,207,237,.9));
+  box-shadow:0 0 0 5px rgba(255,255,255,.2),0 10px 35px rgba(102,92,137,.12);
+}
+header:before,header:after{
+  content:"✧ ･ﾟ♡ ･ﾟ✦";
+  color:#fff;
+  font-family:serif;
+  font-size:19px;
+  font-weight:400;
+  opacity:.95;
+  text-shadow:0 0 9px #fff,0 0 16px #fff;
+  top:12px;left:13px
+}
+header:after{left:auto;right:13px}
+.kicker{color:#77718e;letter-spacing:4px;font-size:10px}
+h1{
+  color:#fff;
+  font-family:Georgia,'Zen Maru Gothic',serif;
+  font-weight:500;
+  letter-spacing:1px;
+  text-shadow:0 1px 0 #b9a9c9,0 0 12px rgba(255,255,255,.95),2px 3px 10px rgba(153,130,177,.3);
+}
+.subtitle{color:#77718e;font-weight:500;letter-spacing:1px}
+.title-edit input,input,textarea,select{
+  border:1px solid rgba(180,160,196,.5);
+  border-radius:5px;
+  background:rgba(255,255,255,.72);
+  color:#5c5870;
+}
+button{
+  border-radius:5px;
+  background:linear-gradient(135deg,#a8cfd5,#c9b9d8);
+  color:#fff;
+  box-shadow:0 3px 0 rgba(127,117,157,.3);
+  letter-spacing:.5px
+}
+button:active{box-shadow:0 1px 0 rgba(127,117,157,.3)}
+.pill{
+  background:rgba(255,255,255,.48);
+  border:1px solid rgba(255,255,255,.9);
+  color:#827894;
+  border-radius:3px;
+  font-family:Georgia,serif;
+  font-weight:400;
+  letter-spacing:1px
+}
+.card{
+  position:relative;
+  background:rgba(255,251,255,.72);
+  border:1px solid rgba(255,255,255,.92);
+  border-radius:7px;
+  padding:18px;
+  box-shadow:0 7px 24px rgba(100,91,131,.09),inset 0 0 24px rgba(255,255,255,.35);
+  backdrop-filter:blur(7px);
+}
+.card:after{
+  content:"✧";
+  position:absolute;
+  top:9px;right:13px;
+  color:rgba(255,255,255,.95);
+  font-size:18px;
+  text-shadow:0 0 8px #fff,0 0 14px #d7c7e9;
+  pointer-events:none
+}
+h2{color:#9182a8;font-family:Georgia,'Zen Maru Gothic',serif;font-weight:500;letter-spacing:.6px}
+.small{color:#817b91}
+.check{
+  background:rgba(255,255,255,.58);
+  border:1px dashed rgba(174,159,194,.58);
+  border-radius:5px;
+  color:#666179;
+}
+.check input{accent-color:#c7a8cf}
+.progress{background:rgba(205,190,218,.28);border-radius:2px}
+.bar{background:linear-gradient(90deg,#e6b9d5,#b8dfe2,#c8bce3);border-radius:2px}
+.meal{
+  border:1px solid rgba(199,180,211,.5);
+  border-radius:5px;
+  background:rgba(255,255,255,.48);
+}
+.meal b{color:#a58aa9}
+.time{background:rgba(194,226,228,.45);border-radius:4px;color:#6d9295}
+footer{color:#888198;letter-spacing:.7px}
+canvas{opacity:.88}
+@media(max-width:440px){
+  .card{padding:14px}
+  header{padding:26px 13px 20px}
+}
+/* soft film haze */
+body:before{
+  content:"";
+  position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:linear-gradient(115deg,rgba(255,255,255,.16),transparent 42%,rgba(255,255,255,.12));
+}
+
+
+/* CLEAR TYPE + SOFT FUTURE RETRO */
+:root{
+  --ink:#25324a;
+  --pink:#f2b8dc;
+  --hot:#bd70b7;
+  --aqua:#8fdde5;
+  --purple:#aaa0df;
+  --paper:#ffffff;
+}
+body{
+  color:#26344d;
+  background:
+    radial-gradient(ellipse at 12% 10%,rgba(255,208,235,.72),transparent 34%),
+    radial-gradient(ellipse at 88% 20%,rgba(161,231,239,.62),transparent 36%),
+    linear-gradient(145deg,#d8d5f0 0%,#f3e5f1 48%,#cce9ed 100%);
+  background-attachment:fixed;
+  font-size:15px;
+  line-height:1.7;
+}
+.wrap{max-width:800px}
+header{
+  border:1px solid rgba(255,255,255,.98);
+  border-radius:18px;
+  background:
+    linear-gradient(120deg,rgba(255,255,255,.92),rgba(230,220,247,.88) 48%,rgba(203,239,240,.92));
+  box-shadow:0 0 0 1px rgba(143,221,229,.5),0 0 28px rgba(137,174,221,.22),0 12px 30px rgba(74,85,130,.12);
+}
+header:before,header:after{
+  color:#fff;
+  text-shadow:0 0 7px #fff,0 0 15px #91dce8,0 0 22px #d8a7dc;
+}
+.kicker{
+  color:#52627e;
+  font-family:'DotGothic16',sans-serif;
+  font-size:12px;
+  letter-spacing:3px;
+  font-weight:700;
+}
+h1{
+  color:#354360;
+  font-family:'DotGothic16','Zen Maru Gothic',sans-serif;
+  font-size:clamp(25px,7vw,42px);
+  letter-spacing:1px;
+  text-shadow:0 1px 0 #fff,0 0 12px rgba(255,255,255,.95);
+}
+.subtitle{color:#435674;font-size:13px;font-weight:700}
+.card{
+  background:rgba(255,255,255,.91);
+  border:1px solid rgba(255,255,255,.98);
+  border-top:2px solid rgba(143,221,229,.85);
+  border-radius:13px;
+  box-shadow:0 5px 22px rgba(63,79,120,.10),inset 0 0 18px rgba(255,255,255,.7);
+  backdrop-filter:blur(10px);
+}
+.card:after{
+  color:#a4a2d6;
+  text-shadow:0 0 8px rgba(143,221,229,.75);
+}
+h2{
+  color:#344969;
+  font-family:'DotGothic16','Zen Maru Gothic',sans-serif;
+  font-size:17px;
+  font-weight:700;
+  letter-spacing:.4px;
+  padding-bottom:7px;
+  border-bottom:1px solid #d8e5ef;
+}
+h2 span{filter:saturate(.75)}
+.small{
+  color:#4d5b72;
+  font-size:13px;
+  line-height:1.8;
+}
+b,strong{color:#35445f}
+.check{
+  background:#f8fbff;
+  border:1px solid #cbdce9;
+  border-radius:9px;
+  color:#33435e;
+  font-size:13px;
+  font-weight:700;
+}
+.check input{accent-color:#8d9bd6}
+input,textarea,select{
+  color:#263750;
+  background:#fff;
+  border:1px solid #b8cbdc;
+  border-radius:8px;
+  font-size:15px;
+}
+input::placeholder,textarea::placeholder{color:#7c899d;opacity:1}
+input:focus,textarea:focus,select:focus{
+  outline:2px solid rgba(110,194,208,.35);
+  border-color:#68b9c9;
+}
+button{
+  background:linear-gradient(110deg,#536d91,#6b83a8 55%,#8b80b8);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.75);
+  border-radius:8px;
+  box-shadow:0 3px 0 #3f5271,0 0 13px rgba(135,177,211,.18);
+  font-size:13px;
+  font-weight:700;
+}
+.pill{
+  background:rgba(255,255,255,.86);
+  border:1px solid #c5d7e6;
+  color:#435c7a;
+  border-radius:5px;
+  font-family:'DotGothic16',sans-serif;
+  font-size:10px;
+  letter-spacing:1px;
+}
+.progress{background:#e5eaf4;border-radius:4px}
+.bar{background:linear-gradient(90deg,#d89ac8,#83cbd5,#9695d4);border-radius:4px}
+.meal{
+  background:#f9fbff;
+  border:1px solid #d4deeb;
+  border-radius:9px;
+}
+.meal b{color:#526a8c}
+.time{
+  background:#e5f4f5;
+  color:#315d6c;
+  border:1px solid #c1e1e5;
+  border-radius:7px;
+}
+footer{color:#52627b;font-size:12px}
+canvas{opacity:1}
+@media(max-width:440px){
+  body{font-size:14px}
+  .small{font-size:12.5px}
+  .card{padding:14px}
+}
+/* restrained holographic details */
+header:after{
+  content:"✦  01 / DREAM MODE  ✦";
+  top:auto;
+  bottom:8px;
+  right:12px;
+  font-family:'DotGothic16',sans-serif;
+  font-size:9px;
+  letter-spacing:1.5px;
+  color:#607e9c;
+  text-shadow:none;
+  opacity:.9;
+}
+header:before{
+  content:"◈  SYSTEM ONLINE";
+  top:9px;
+  left:12px;
+  font-family:'DotGothic16',sans-serif;
+  font-size:9px;
+  letter-spacing:1px;
+  color:#607e9c;
+  text-shadow:none;
+  opacity:.9;
+}
+
+
+/* EDO PERIOD / WASHI & UKIYO-E THEME */
+:root{
+  --ink:#292d36;
+  --indigo:#263d5b;
+  --deep:#1d3049;
+  --vermillion:#b94b3d;
+  --gold:#b18a4a;
+  --washi:#f3ead7;
+  --paper:#fbf5e8;
+}
+body{
+  color:#30333a;
+  background-color:#d9cbb0;
+  background-image:
+    radial-gradient(ellipse at 18% 12%,rgba(255,250,232,.78),transparent 42%),
+    radial-gradient(ellipse at 85% 80%,rgba(177,138,74,.18),transparent 40%),
+    repeating-linear-gradient(0deg,rgba(80,62,39,.035) 0px,rgba(80,62,39,.035) 1px,transparent 1px,transparent 5px),
+    linear-gradient(135deg,#d9cdb6,#eee2ca 50%,#cfc0a4);
+  background-attachment:fixed;
+  font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;
+  line-height:1.8;
+  font-size:15px;
+}
+.wrap{max-width:800px}
+header{
+  position:relative;
+  overflow:hidden;
+  border:3px double #9d7947;
+  border-radius:2px;
+  background:
+    repeating-linear-gradient(135deg,rgba(38,61,91,.045) 0px,rgba(38,61,91,.045) 2px,transparent 2px,transparent 9px),
+    linear-gradient(135deg,rgba(250,244,229,.97),rgba(239,224,196,.96));
+  box-shadow:0 6px 18px rgba(65,48,28,.16),inset 0 0 0 5px rgba(255,255,255,.28);
+}
+header:before{
+  content:"❖　養生之間　❖";
+  position:absolute;top:10px;left:50%;transform:translateX(-50%);
+  color:#8d493c;text-shadow:none;opacity:1;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:11px;letter-spacing:3px;white-space:nowrap;
+}
+header:after{
+  content:"江戸の暮らしに学ぶ";
+  position:absolute;bottom:7px;right:12px;left:auto;top:auto;
+  color:#6e604b;text-shadow:none;opacity:1;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:10px;letter-spacing:2px;
+}
+.kicker{
+  color:#9e493d;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:12px;font-weight:700;letter-spacing:4px;
+}
+h1{
+  color:#263d5b;
+  font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;
+  font-size:clamp(27px,7vw,40px);
+  font-weight:700;letter-spacing:4px;
+  text-shadow:1px 1px 0 #fff8e9,2px 3px 0 rgba(177,138,74,.2);
+}
+.subtitle{
+  color:#694a3e;font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:13px;font-weight:700;letter-spacing:1px;
+}
+.card{
+  position:relative;
+  background:
+    repeating-linear-gradient(0deg,rgba(115,94,62,.025) 0px,rgba(115,94,62,.025) 1px,transparent 1px,transparent 4px),
+    rgba(250,246,235,.96);
+  border:1px solid #cbb994;
+  border-top:3px solid #344d6b;
+  border-radius:2px;
+  box-shadow:0 4px 12px rgba(62,48,31,.10),inset 0 0 0 3px rgba(255,255,255,.28);
+  backdrop-filter:none;
+}
+.card:after{
+  content:"❖";position:absolute;top:8px;right:12px;
+  color:#b28b4e;font-size:15px;text-shadow:none;opacity:.9;
+}
+h2{
+  color:#293f5d;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:17px;font-weight:700;letter-spacing:2px;
+  border-bottom:1px solid #cbb994;padding-bottom:7px;
+}
+.small{color:#5c574d;font-size:13px;line-height:1.85}
+b,strong{color:#963f35}
+.check{
+  background:rgba(255,252,244,.88);
+  border:1px solid #d5c5a5;border-radius:2px;
+  color:#343943;font-size:13px;font-weight:600;
+}
+.check input{accent-color:#a94a3d}
+input,textarea,select{
+  color:#30343b;background:#fffaf0;
+  border:1px solid #bba982;border-radius:2px;font-size:14px;
+}
+input::placeholder,textarea::placeholder{color:#827866;opacity:1}
+input:focus,textarea:focus,select:focus{
+  outline:2px solid rgba(38,61,91,.2);border-color:#344d6b;
+}
+button{
+  color:#fffaf0;
+  background:linear-gradient(135deg,#263d5b,#3d5876);
+  border:1px solid #1d3049;border-radius:2px;
+  box-shadow:0 3px 0 #17263a;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-weight:700;letter-spacing:1px;
+}
+.pill{
+  color:#8e4037;background:#f7ecda;
+  border:1px solid #c9ad7e;border-radius:2px;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:10px;letter-spacing:1px;
+}
+.progress{background:#e4d9c4;border-radius:0}
+.bar{background:linear-gradient(90deg,#344d6b,#68808a,#b04b3d);border-radius:0}
+.meal{
+  background:#fffaf0;border:1px solid #d5c5a5;border-radius:2px;
+}
+.meal b{color:#344d6b}
+.time{
+  color:#fffaf0;background:#344d6b;
+  border:1px solid #1d3049;border-radius:2px;
+}
+footer{color:#675b49;font-family:"Yu Mincho","Noto Serif JP",serif}
+canvas{opacity:.95}
+@media(max-width:440px){
+  body{font-size:14px}
+  .small{font-size:12.5px}
+  .card{padding:14px}
+  header{padding-top:32px}
+}
+
+
+/* AGED UKIYO-E WOODBLOCK PRINT LOOK */
+body{
+  color:#343a37;
+  background-color:#b7b8a4;
+  background-image:
+    radial-gradient(ellipse at 50% 12%,rgba(242,222,174,.72),transparent 58%),
+    repeating-linear-gradient(0deg,rgba(65,57,43,.075) 0px,rgba(65,57,43,.075) 1px,transparent 1px,transparent 4px),
+    repeating-linear-gradient(90deg,rgba(255,248,220,.12) 0px,rgba(255,248,220,.12) 1px,transparent 1px,transparent 7px),
+    linear-gradient(180deg,#b8c8bd 0%,#e8d7ad 24%,#d8c99e 62%,#a9b6a8 100%);
+  background-attachment:fixed;
+  font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;
+}
+header{
+  border:2px solid #4b5147;
+  border-radius:0;
+  background:
+    repeating-linear-gradient(0deg,rgba(76,60,37,.055) 0px,rgba(76,60,37,.055) 1px,transparent 1px,transparent 5px),
+    linear-gradient(180deg,#ead9ad,#e4d0a0);
+  box-shadow:3px 4px 0 rgba(52,53,44,.2);
+}
+header:before{
+  content:"江戸風 健康養生帖";
+  color:#983f35;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:11px;letter-spacing:3px;
+  text-shadow:none;
+}
+header:after{
+  content:"日々の記録";
+  color:#4b5147;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  font-size:10px;letter-spacing:2px;
+  text-shadow:none;
+}
+.kicker{color:#963f35;font-family:"Yu Mincho","Noto Serif JP",serif;letter-spacing:4px}
+h1{
+  color:#273f52;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  letter-spacing:4px;
+  text-shadow:1px 1px 0 #f4e8c7;
+}
+.subtitle{color:#5b5140}
+.card{
+  background:
+    repeating-linear-gradient(0deg,rgba(85,67,42,.035) 0px,rgba(85,67,42,.035) 1px,transparent 1px,transparent 5px),
+    #f0e5c9;
+  border:1px solid #8b8064;
+  border-top:3px solid #344c5c;
+  border-radius:0;
+  box-shadow:3px 4px 0 rgba(55,53,43,.13);
+  backdrop-filter:none;
+}
+.card:after{color:#a64a3b;text-shadow:none}
+h2{
+  color:#2e4b5c;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+  letter-spacing:2px;
+  border-bottom:1px solid #9c8b69;
+}
+.small{color:#4f4a3e}
+.check{
+  background:#f6edd9;
+  border:1px solid #b4a27e;
+  border-radius:0;
+  color:#343a37;
+}
+.check input{accent-color:#9d4d40}
+input,textarea,select{
+  background:#f8f0df;
+  color:#343a37;
+  border:1px solid #928366;
+  border-radius:0;
+}
+input::placeholder,textarea::placeholder{color:#766d5b;opacity:1}
+button{
+  background:#344d5d;
+  color:#f8edcf;
+  border:1px solid #263b48;
+  border-radius:0;
+  box-shadow:2px 3px 0 #8f493c;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+}
+.pill{
+  background:#e7d7b4;
+  color:#873f35;
+  border:1px solid #a98a5e;
+  border-radius:0;
+  font-family:"Yu Mincho","Noto Serif JP",serif;
+}
+.progress{background:#d3c7a7;border-radius:0}
+.bar{background:linear-gradient(90deg,#344d5d,#718b83,#b65b49);border-radius:0}
+.meal{background:#f7eedb;border:1px solid #b9a782;border-radius:0}
+.meal b{color:#344d5d}
+.time{background:#344d5d;color:#f8edcf;border-radius:0}
+footer{color:#5e5545}
+
+
+/* DREAMLIGHT / SOFT-FOCUS BLUE HAZE */
+:root{
+  --ink:#35445d;
+  --pink:#d9b5d2;
+  --hot:#bda6d8;
+  --aqua:#a8d9ef;
+  --purple:#aeb9e8;
+  --paper:#f5f4f1;
+}
+html{min-height:100%;background:#8daacb}
+body{
+  position:relative;
+  isolation:isolate;
+  color:#35445d;
+  font-family:"Zen Maru Gothic","Hiragino Kaku Gothic ProN",sans-serif;
+  background:
+    radial-gradient(ellipse at 17% 7%,rgba(255,255,255,.92) 0%,rgba(228,238,255,.42) 25%,transparent 47%),
+    radial-gradient(ellipse at 88% 22%,rgba(123,173,237,.64),transparent 46%),
+    radial-gradient(ellipse at 48% 78%,rgba(255,235,237,.56),transparent 48%),
+    linear-gradient(150deg,#9cb7e0 0%,#c7d8ed 34%,#e7d9e7 64%,#a9c5dc 100%);
+  background-attachment:fixed;
+  font-size:15px;
+  line-height:1.8;
+}
+body:before{
+  content:"";
+  position:fixed;inset:-20px;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 50% 48%,transparent 18%,rgba(25,42,83,.13) 100%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0px,rgba(255,255,255,.045) 1px,transparent 1px,transparent 3px);
+  filter:blur(1px);
+  opacity:.9;
+}
+body:after{
+  content:"♪   ♫     ♬          ♪";
+  position:fixed;z-index:-1;pointer-events:none;
+  left:3%;top:15%;width:94%;
+  color:rgba(255,255,255,.38);
+  font-family:Georgia,serif;
+  font-size:clamp(30px,8vw,76px);
+  letter-spacing:16px;
+  text-shadow:0 0 18px rgba(255,255,255,.65);
+  transform:rotate(-13deg);
+  white-space:normal;
+}
+.wrap{max-width:790px;padding-top:24px}
+header{
+  border:1px solid rgba(255,255,255,.78);
+  border-radius:3px;
+  background:
+    radial-gradient(ellipse at 48% 8%,rgba(255,255,255,.96),rgba(255,255,255,.36) 35%,transparent 65%),
+    linear-gradient(135deg,rgba(175,207,241,.74),rgba(225,215,235,.78),rgba(151,190,225,.75));
+  box-shadow:0 0 0 1px rgba(255,255,255,.22),0 12px 35px rgba(39,64,113,.18),inset 0 0 35px rgba(255,255,255,.32);
+  backdrop-filter:blur(5px);
+}
+header:before{
+  content:"✧  DREAMLIGHT DIARY  ✧";
+  color:rgba(255,255,255,.9);
+  font-family:Georgia,serif;
+  font-size:10px;letter-spacing:4px;
+  text-shadow:0 0 8px #fff,0 1px 5px #6d84b4;
+}
+header:after{
+  content:"a little light in every day";
+  color:rgba(255,255,255,.9);
+  font-family:Georgia,serif;
+  font-size:10px;letter-spacing:2px;
+  text-shadow:0 0 8px #fff,0 1px 5px #6d84b4;
+}
+.kicker{
+  color:#536b91;
+  font-family:Georgia,"Zen Maru Gothic",serif;
+  font-size:11px;letter-spacing:4px;font-weight:700;
+}
+h1{
+  color:#fff;
+  font-family:Georgia,"Zen Maru Gothic",serif;
+  font-weight:500;
+  letter-spacing:2px;
+  text-shadow:0 1px 2px rgba(54,74,119,.45),0 0 10px #fff,0 0 24px rgba(255,255,255,.95);
+}
+.subtitle{color:#435b7d;font-size:12px;font-weight:700;letter-spacing:1px}
+.card{
+  position:relative;
+  background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(242,246,255,.76));
+  border:1px solid rgba(255,255,255,.9);
+  border-top:1px solid rgba(255,255,255,.98);
+  border-radius:4px;
+  box-shadow:0 7px 25px rgba(43,65,108,.12),inset 0 0 22px rgba(255,255,255,.48);
+  backdrop-filter:blur(8px);
+}
+.card:after{
+  content:"✧";
+  color:rgba(255,255,255,.95);
+  font-size:20px;
+  text-shadow:0 0 8px #fff,0 0 18px #b5c9f0;
+}
+h2{
+  color:#425d84;
+  font-family:Georgia,"Zen Maru Gothic",serif;
+  font-weight:700;
+  letter-spacing:1px;
+  border-bottom:1px solid rgba(125,153,194,.35);
+  padding-bottom:7px;
+}
+.small{color:#52647f;font-size:12px;line-height:1.8}
+b,strong{color:#455d82}
+.check{
+  color:#405675;
+  background:rgba(255,255,255,.66);
+  border:1px solid rgba(255,255,255,.95);
+  border-radius:3px;
+  font-size:13px;
+}
+.check input{accent-color:#8b9fce}
+input,textarea,select{
+  color:#35445d;
+  background:rgba(255,255,255,.82);
+  border:1px solid rgba(122,151,194,.48);
+  border-radius:3px;
+  font-size:14px;
+}
+input::placeholder,textarea::placeholder{color:#7a89a2;opacity:1}
+input:focus,textarea:focus,select:focus{outline:2px solid rgba(159,193,228,.55);border-color:#91b8d8}
+button{
+  color:#fff;
+  background:linear-gradient(120deg,#647fa8,#8794c1 55%,#a58eb9);
+  border:1px solid rgba(255,255,255,.85);
+  border-radius:3px;
+  box-shadow:0 3px 0 rgba(64,83,125,.42),0 0 15px rgba(255,255,255,.35);
+  font-weight:700;
+}
+.pill{
+  color:#536b91;
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:3px;
+  font-family:Georgia,serif;
+  letter-spacing:1px;
+}
+.progress{background:rgba(112,143,189,.18);border-radius:2px}
+.bar{background:linear-gradient(90deg,#d8aecd,#a7cde8,#9da9d7);border-radius:2px}
+.meal{
+  background:rgba(255,255,255,.68);
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:3px;
+}
+.meal b{color:#526b94}
+.time{color:#435d82;background:rgba(207,226,244,.8);border:1px solid rgba(255,255,255,.9);border-radius:3px}
+footer{color:#536783}
+@media(max-width:440px){
+  body{font-size:14px}
+  .card{padding:14px}
+  .small{font-size:12px}
+}
+
+
+/* EXTRA DREAMY: OVEREXPOSED PASTEL / GLASS CHARMS / ANALOG HAZE */
+body{
+  background:
+    radial-gradient(ellipse at 18% 12%,rgba(255,255,255,.98) 0%,rgba(255,255,255,.48) 17%,transparent 43%),
+    radial-gradient(ellipse at 78% 18%,rgba(144,190,255,.72),transparent 42%),
+    radial-gradient(ellipse at 70% 78%,rgba(255,194,230,.60),transparent 42%),
+    radial-gradient(ellipse at 22% 78%,rgba(177,242,239,.48),transparent 40%),
+    linear-gradient(135deg,#9fc6ef 0%,#d5d9f5 35%,#f4d9ec 68%,#b9e4ef 100%);
+  background-attachment:fixed;
+}
+body:before{
+  content:"";
+  position:fixed;inset:-35px;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 46% 42%,rgba(255,255,255,.62),transparent 30%),
+    radial-gradient(ellipse at 50% 50%,transparent 30%,rgba(37,55,101,.20) 100%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.075) 0px,rgba(255,255,255,.075) 1px,transparent 1px,transparent 3px);
+  filter:blur(3px);
+  opacity:1;
+}
+body:after{
+  content:"✧　♫　✦　　 ♡　♬　✧　　 ⋆";
+  position:fixed;z-index:-1;pointer-events:none;
+  left:0;top:17%;width:100%;
+  color:rgba(255,255,255,.58);
+  font-family:Georgia,serif;
+  font-size:clamp(24px,7vw,66px);
+  letter-spacing:7px;
+  text-shadow:0 0 12px #fff,0 0 25px rgba(255,255,255,.9);
+  transform:rotate(-12deg);
+  white-space:normal;
+}
+header{
+  border:1px solid rgba(255,255,255,.9);
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.98),transparent 56%),
+    linear-gradient(125deg,rgba(168,213,250,.68),rgba(255,220,243,.76),rgba(179,231,242,.75));
+  box-shadow:0 0 0 3px rgba(255,255,255,.20),0 0 38px rgba(255,255,255,.46),0 15px 38px rgba(64,92,150,.20),inset 0 0 30px rgba(255,255,255,.55);
+  backdrop-filter:blur(9px) saturate(1.18);
+}
+header:before{
+  content:"✧  DREAM IN PASTEL  ✧";
+  color:rgba(255,255,255,.96);
+  font-size:10px;letter-spacing:5px;
+  text-shadow:0 0 8px #fff,0 0 18px #a8c8f6;
+}
+header:after{
+  content:"little things, like stardust";
+  color:rgba(255,255,255,.98);
+  font-size:10px;letter-spacing:2px;
+  text-shadow:0 0 9px #fff,0 0 18px #d9a9e2;
+}
+h1{
+  color:#fff;
+  text-shadow:0 0 4px #fff,0 0 12px #fff,0 0 28px rgba(255,255,255,.98),0 2px 5px rgba(69,92,145,.42);
+  letter-spacing:3px;
+}
+.card{
+  background:
+    radial-gradient(ellipse at 15% 0%,rgba(255,255,255,.88),transparent 55%),
+    linear-gradient(145deg,rgba(255,255,255,.77),rgba(242,247,255,.63));
+  border:1px solid rgba(255,255,255,.92);
+  border-radius:8px;
+  box-shadow:0 9px 30px rgba(57,80,133,.12),0 0 20px rgba(255,255,255,.30),inset 0 0 26px rgba(255,255,255,.48);
+  backdrop-filter:blur(12px) saturate(1.15);
+}
+.card:after{
+  content:"✧";
+  color:rgba(255,255,255,.98);
+  font-size:23px;
+  text-shadow:0 0 9px #fff,0 0 22px #a8d6f2;
+}
+h2{
+  color:#405d86;
+  text-shadow:0 1px 0 rgba(255,255,255,.9);
+}
+.check{
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(255,255,255,.98);
+  box-shadow:inset 0 0 12px rgba(255,255,255,.62);
+}
+input,textarea,select{
+  background:rgba(255,255,255,.88);
+  border:1px solid rgba(151,180,220,.55);
+  box-shadow:inset 0 1px 7px rgba(125,154,204,.08);
+}
+button{
+  background:linear-gradient(115deg,#8aaed9,#b49acb 55%,#d99fc9);
+  box-shadow:0 3px 0 rgba(89,104,153,.35),0 0 16px rgba(255,255,255,.38);
+}
+.pill{
+  background:rgba(255,255,255,.78);
+  border:1px solid rgba(255,255,255,.98);
+  box-shadow:0 0 10px rgba(255,255,255,.3);
+}
+.meal{
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(255,255,255,.94);
+}
+.progress{background:rgba(255,255,255,.65)}
+.bar{background:linear-gradient(90deg,#f2b5df,#a8d9f0,#b5b4e8,#b6ebd7)}
+.time{background:rgba(210,232,251,.82);border:1px solid rgba(255,255,255,.95)}
+
+
+/* FLOATING SOAP BUBBLES — dreamy, translucent and playful */
+.bubble-sky{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+  pointer-events:none;
+  contain:layout paint;
+}
+.bubble{
+  position:absolute;
+  bottom:-110px;
+  display:block;
+  width:var(--s,34px);
+  height:var(--s,34px);
+  border-radius:50%;
+  opacity:0;
+  background:
+    radial-gradient(circle at 28% 23%,rgba(255,255,255,.98) 0 4%,rgba(255,255,255,.42) 10%,transparent 23%),
+    radial-gradient(circle at 72% 78%,rgba(255,255,255,.18),transparent 34%),
+    radial-gradient(circle at 45% 45%,rgba(192,232,255,.08),rgba(255,197,239,.12) 48%,rgba(173,220,255,.2) 72%,rgba(255,255,255,.06));
+  border:1px solid rgba(255,255,255,.72);
+  box-shadow:
+    inset 3px 3px 8px rgba(255,255,255,.75),
+    inset -4px -5px 10px rgba(155,194,255,.16),
+    0 0 13px rgba(255,255,255,.34);
+  animation: bubble-rise var(--t,17s) linear infinite;
+  animation-delay:var(--d,0s);
+}
+.bubble:before{
+  content:"";
+  position:absolute;
+  left:19%;top:15%;
+  width:34%;height:15%;
+  border-radius:50%;
+  background:rgba(255,255,255,.85);
+  filter:blur(1px);
+  transform:rotate(-32deg);
+}
+.bubble:after{
+  content:"";
+  position:absolute;
+  right:17%;bottom:20%;
+  width:20%;height:20%;
+  border-radius:50%;
+  background:rgba(255,210,244,.38);
+  filter:blur(2px);
+}
+@keyframes bubble-rise{
+  0%{transform:translate3d(0,0,0) scale(.72);opacity:0}
+  9%{opacity:.58}
+  48%{transform:translate3d(var(--drift,28px),-52vh,0) scale(1);opacity:.48}
+  85%{opacity:.34}
+  100%{transform:translate3d(calc(var(--drift,28px) * -1),-112vh,0) scale(1.16);opacity:0}
+}
+.bubble:nth-child(1){left:5%;--s:25px;--t:18s;--d:-8s;--drift:30px}
+.bubble:nth-child(2){left:17%;--s:52px;--t:23s;--d:-16s;--drift:-24px}
+.bubble:nth-child(3){left:31%;--s:18px;--t:16s;--d:-3s;--drift:18px}
+.bubble:nth-child(4){left:46%;--s:39px;--t:21s;--d:-12s;--drift:-35px}
+.bubble:nth-child(5){left:61%;--s:64px;--t:25s;--d:-20s;--drift:28px}
+.bubble:nth-child(6){left:76%;--s:28px;--t:17s;--d:-6s;--drift:-22px}
+.bubble:nth-child(7){left:90%;--s:46px;--t:22s;--d:-14s;--drift:20px}
+.bubble:nth-child(8){left:24%;--s:33px;--t:20s;--d:-10s;--drift:35px}
+.bubble:nth-child(9){left:70%;--s:20px;--t:15s;--d:-4s;--drift:-18px}
+.bubble:nth-child(10){left:54%;--s:30px;--t:19s;--d:-17s;--drift:25px}
+.wrap{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){
+  .bubble{animation:none;opacity:.2;bottom:12%}
+}
+
+</style>
+</head>
+<body>
+
+<div class="bubble-sky" aria-hidden="true">
+  <i class="bubble"></i><i class="bubble"></i><i class="bubble"></i>
+  <i class="bubble"></i><i class="bubble"></i><i class="bubble"></i>
+  <i class="bubble"></i><i class="bubble"></i><i class="bubble"></i>
+  <i class="bubble"></i>
+</div>
+<main class="wrap">
+<header>
+<div class="kicker">DREAMLIGHT DIARY　✧</div>
+<h1 id="mainTitle">LITTLE LIGHT<br>HEALTH DIARY</h1>
+<div class="subtitle">soft days　♡　slow living　♡　little by little</div>
+<div class="title-edit"><input id="titleInput" maxlength="32" placeholder="好きなタイトルに変えてね"><button id="saveTitle">TITLE SAVE ✦</button></div>
+<div><span class="pill">Y2K POP</span><span class="pill">DAILY LOG</span><span class="pill">LOVE YOURSELF</span></div>
+</header>
+
+<section class="card">
+<h2><span>💿</span>TODAY'S CHECK LIST</h2>
+<div class="small" id="dateLabel"></div>
+<div class="grid" id="checks">
+<label class="check"><input type="checkbox" data-key="walk"> 🚶 お散歩・外の空気</label>
+<label class="check"><input type="checkbox" data-key="train"> 💪 やさしい筋トレ</label>
+<label class="check"><input type="checkbox" data-key="meal"> 🍓 3食を意識する</label>
+<label class="check"><input type="checkbox" data-key="water"> 💧 こまめに水分</label>
+<label class="check"><input type="checkbox" data-key="stretch"> 🫧 ストレッチ</label>
+<label class="check"><input type="checkbox" data-key="sleep"> 🌙 休む時間を作る</label>
+</div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div class="small" id="progressText">0 / 6 done — 自分のペースでOK ♡</div>
+</section>
+
+<section class="card">
+<h2><span>🎀</span>MY DAILY ROUTINE</h2>
+<div class="small">時間は目安だよ！学校やバイトの日は入れ替えてOK</div>
+<div class="routine-row"><div class="time">MORNING</div><div><b>☀️ 朝のスタート</b><div class="small">起きたら水分補給 → 朝ごはん → 余裕があれば軽く伸び</div></div></div>
+<div class="routine-row"><div class="time">DAYTIME</div><div><b>🩵 日中のリセット</b><div class="small">移動や休憩で少し歩く → 昼ごはん → 水分をとる</div></div></div>
+<div class="routine-row"><div class="time">EVENING</div><div><b>💗 夕方のアクティブ時間</b><div class="small">散歩 10〜20分くらい → 筋トレは週2〜3回・短時間から</div></div></div>
+<div class="routine-row"><div class="time">NIGHT</div><div><b>🌙 おやすみ準備</b><div class="small">夜ごはん → お風呂 → やさしくストレッチ → しっかり睡眠</div></div></div>
+</section>
+
+<section class="card">
+<h2><span>🍒</span>FOOD IDEAS — なに食べる？</h2>
+<div class="small">食事は抜かずに、主食・主菜・副菜を組み合わせよう。毎食完璧じゃなくて大丈夫！</div>
+<div class="meal"><b>☀️ 朝ごはん</b><p>ごはん or トースト ＋ 卵 / ヨーグルト ＋ バナナや果物</p></div>
+<div class="meal"><b>🍱 昼ごはん</b><p>ごはん ＋ 鶏肉・魚・豆腐など ＋ 野菜や汁物</p></div>
+<div class="meal"><b>🌙 夜ごはん</b><p>ごはん ＋ 肉・魚・卵・大豆製品のどれか ＋ 野菜たっぷりのおかず</p></div>
+<div class="meal"><b>🍓 おやつ・小腹がすいたら</b><p>果物、ヨーグルト、チーズ、おにぎり、ナッツなど好きなものを適量に</p></div>
+<p class="small">水やお茶をこまめに。食事量を極端に減らしたり、食事を抜いたりする必要はないよ。成長期の体に必要な栄養を大切にしよう。</p>
+</section>
+
+
+<section class="card" id="streakCard">
+<h2><span>🔥</span>HABIT STREAK — れんぞく達成</h2>
+<div class="small">その日にチェックが1つ以上ついた日を数えるよ。お休みの日があっても自分を責めずに再スタート♡</div>
+<div style="display:flex;align-items:center;gap:14px;margin:12px 0"><div style="font-size:42px">🔥</div><div><strong id="streakCount" style="font-size:30px;color:#e34ab5">0 DAYS</strong><div class="small">連続記録</div></div></div>
+<div class="small" id="streakNote">今日のチェックを始めよう！</div>
+</section>
+
+<section class="card">
+<h2><span>🚶</span>WALK & STEP LOG</h2>
+<div class="small">歩数はスマホのヘルスケア等で確認して入力してね（このサイトが自動計測する機能ではないよ）</div>
+<div class="two"><label class="small">今日の歩数<input id="stepsInput" type="number" min="0" placeholder="例 3500"></label><label class="small">お散歩した時間（分）<input id="walkMinutes" type="number" min="0" placeholder="例 20"></label></div>
+<div style="display:flex;justify-content:flex-end;margin-top:9px"><button id="saveWalk">SAVE WALK ♡</button></div><div class="small" id="walkSaved"></div>
+</section>
+
+<section class="card" id="workoutPlan">
+<h2><span>🏋️</span>HOME WORKOUT CLUB</h2>
+<div class="small">家でできる全身＋お腹まわりの基礎メニュー！まずは週2回、AとBを交互に。各種目は最初は1セットで十分。回数よりフォームと呼吸を大切にしてね。</div>
+<div class="meal"><b>💗 DAY A — 下半身＆お腹</b><p><b>スクワット</b>：6〜10回。足は肩幅くらい、椅子に座るようにお尻を後ろへ。膝はつま先と同じ向きに。</p><p><b>グルートブリッジ</b>：8〜10回。仰向けで膝を立て、お尻をゆっくり持ち上げて戻す。</p><p><b>膝つきプランク</b>：10〜20秒。肘を肩の下につき、膝を床につけて頭から膝を一直線に。腰を反らさない。</p></div>
+<div class="meal"><b>🩵 DAY B — 上半身＆体幹</b><p><b>壁腕立て</b>：6〜10回。壁に手をつき、体を一直線にして胸を壁へ近づける。</p><p><b>デッドバグ</b>：左右各5回。仰向けで手足を上げ、腰が反らない範囲で反対の手足をゆっくり伸ばす。</p><p><b>バードドッグ</b>：左右各5回。四つんばいで反対の手と足を伸ばし、体が傾かないように戻す。</p></div>
+<div class="meal"><b>✨ お腹を意識する追加メニュー（余裕がある日だけ）</b><p><b>ショートクランチ</b>：5〜8回。仰向けで膝を立て、息を吐きながら肩甲骨が少し浮く程度に上体を丸める。首を引っ張らない。</p><p><b>サイドプランク・膝つき</b>：左右10〜15秒。横向きで膝を曲げ、肘で支えて腰を少し持ち上げる。</p></div>
+<div class="meal"><b>🌙 毎回の前後</b><p>始める前にその場足踏みや肩回しを3〜5分。終わったらゆっくり呼吸して軽くストレッチ。</p></div>
+<div class="small">目安：AとBの間は休む日を入れてね。慣れるまでは1セットだけでOK。筋肉痛が強い日、痛み・めまい・息苦しさがある日は中止して休もう。できる回数は日によって変わって大丈夫！</div>
+</section>
+
+<section class="card">
+<h2><span>📸</span>MY PHOTO ALBUM</h2>
+<div class="small">お気に入りの景色や思い出を貼ってね。写真はこの端末のブラウザ内に保存されるよ。</div>
+<input id="photoInput" type="file" accept="image/*" multiple>
+<div id="photoAlbum" class="grid" style="margin-top:12px"></div>
+</section>
+
+<section class="card">
+<h2><span>🎯</span>MY GOALS — 目標設定</h2>
+<div class="small">大きな目標じゃなくてOK！自分を大切にする小さな目標を決めよう。</div>
+<label class="small">わたしの目標<input id="goalInput" maxlength="90" placeholder="例：週に2回ゆっくり筋トレする"></label>
+<div class="two" style="margin-top:8px"><label class="small">目標の期限<input id="goalDate" type="date"></label><label class="small">進み具合<select id="goalStatus"><option value="これから">これから</option><option value="取り組み中">取り組み中</option><option value="できた！">できた！</option></select></label></div>
+<div style="display:flex;justify-content:flex-end;margin-top:9px"><button id="saveGoal">SAVE MY GOAL ✦</button></div>
+<div class="meal" id="goalDisplay"><b>まだ目標がないよ</b><p>小さな目標を決めてみよう ♡</p></div>
+</section>
+
+
+<section class="card" id="healthRecords">
+<h2><span>📊</span>MY HEALTH RECORD GRAPH</h2>
+<div class="small">歩数・散歩・睡眠・体調の変化を見返せる記録ページだよ ♡ 数字の達成より、元気に過ごせたかを大切にしよう。</div>
+<div class="two" style="margin-top:10px">
+<label class="small">睡眠時間（時間）<input id="sleepHours" type="number" min="0" max="24" step=".5" placeholder="例 8"></label>
+<label class="small">今日の調子<select id="wellness"><option value="">選んでね</option><option>元気！</option><option>ふつう</option><option>少し疲れた</option><option>ゆっくり休みたい</option></select></label>
+</div>
+<label class="small" style="display:block;margin-top:8px">ひとことメモ<input id="healthMemo" maxlength="100" placeholder="よく眠れた・気分がよかった など"></label>
+<div style="display:flex;justify-content:flex-end;margin-top:9px"><button id="saveHealth">SAVE HEALTH LOG ♡</button></div>
+<div class="small" id="healthSaved"></div>
+<div class="meal" style="margin-top:12px"><b>📈 最近7日間の歩数</b><canvas id="stepsChart" height="180" style="width:100%;display:block"></canvas></div>
+<div class="meal"><b>🌙 最近7日間の睡眠時間</b><canvas id="sleepChart" height="180" style="width:100%;display:block"></canvas></div>
+<div class="small">※歩数はスマホのヘルスケア等で確認して入力してね。睡眠時間や体調は目安として記録しよう。</div>
+</section>
+<section class="card">
+<h2><span>💗</span>体重の記録について</h2>
+<p class="small">体重は成長や体調によって自然に変わるものだよ。今は数字だけで目標を決めず、必要があれば保護者や医療者と相談して記録しよう。このサイトでは体重の増減を評価するグラフではなく、毎日の健康習慣や体調の変化を振り返ることをおすすめするよ。</p>
+</section>
+
+<section class="card">
+<h2><span>📓</span>MY LITTLE DIARY</h2>
+<label class="small" for="diary">今日できたこと・気分・明日やりたいことを書いてね ♡</label>
+<textarea id="diary" placeholder="今日はむくと源太とお散歩できた！..."></textarea>
+<div style="display:flex;justify-content:flex-end;margin-top:9px"><button id="saveDiary">SAVE MY DAY ♡</button></div>
+<div class="small" id="savedMsg" aria-live="polite"></div>
+</section>
+<footer>✧ YOU DON'T HAVE TO BE PERFECT — JUST TAKE CARE OF YOU ✧<br>記録と写真はこの端末のブラウザに保存されるよ</footer>
+</main>
+<script>
+const today=new Date(), keyDate=today.toLocaleDateString('ja-JP');
+document.getElementById('dateLabel').textContent='📅 '+keyDate+' の記録';
+const dailyKey='y2k-health-'+today.toISOString().slice(0,10);
+let saved=JSON.parse(localStorage.getItem(dailyKey)||'{}');
+const boxes=[...document.querySelectorAll('[data-key]')];
+function update(){let n=0;boxes.forEach(b=>{b.checked=!!saved[b.dataset.key];if(b.checked)n++});document.getElementById('bar').style.width=(n/6*100)+'%';document.getElementById('progressText').textContent=n+' / 6 done — '+(n===6?'ALL DONE! 最高やん ✨':'自分のペースでOK ♡')}
+boxes.forEach(b=>b.addEventListener('change',()=>{saved[b.dataset.key]=b.checked;localStorage.setItem(dailyKey,JSON.stringify(saved));update()}));update();
+const title=localStorage.getItem('y2k-title');if(title){document.getElementById('mainTitle').textContent=title;document.getElementById('titleInput').value=title.replace(/\n/g,' ')}
+document.getElementById('saveTitle').onclick=()=>{let v=document.getElementById('titleInput').value.trim();if(v){document.getElementById('mainTitle').textContent=v;localStorage.setItem('y2k-title',v)}};
+const diaryKey='y2k-diary-'+today.toISOString().slice(0,10);document.getElementById('diary').value=localStorage.getItem(diaryKey)||'';
+document.getElementById('saveDiary').onclick=()=>{localStorage.setItem(diaryKey,document.getElementById('diary').value);document.getElementById('savedMsg').textContent='保存したよ！今日もおつかれさま ♡'};
+
+// Streak: count consecutive calendar days with at least one habit checked.
+function dateKey(d){return d.toISOString().slice(0,10)}
+function hasAnyDone(d){const v=JSON.parse(localStorage.getItem('y2k-health-'+dateKey(d))||'{}');return Object.values(v).some(Boolean)}
+function refreshStreak(){let d=new Date();d.setHours(0,0,0,0);let count=0;while(hasAnyDone(d)){count++;d.setDate(d.getDate()-1)}document.getElementById('streakCount').textContent=count+' DAYS';document.getElementById('streakNote').textContent=count?'いいペース！続けられた日を大切にしよう ✨':'今日のチェックを1つつけると記録が始まるよ ♡'}
+refreshStreak();boxes.forEach(b=>b.addEventListener('change',refreshStreak));
+// Walk log
+const walkKey='y2k-walk-'+today.toISOString().slice(0,10);let walkData=JSON.parse(localStorage.getItem(walkKey)||'{}');document.getElementById('stepsInput').value=walkData.steps||'';document.getElementById('walkMinutes').value=walkData.minutes||'';
+document.getElementById('saveWalk').onclick=()=>{walkData={steps:document.getElementById('stepsInput').value,minutes:document.getElementById('walkMinutes').value};localStorage.setItem(walkKey,JSON.stringify(walkData));document.getElementById('walkSaved').textContent='今日の記録を保存したよ ♡'};
+// Goals
+const goal=JSON.parse(localStorage.getItem('y2k-goal')||'null');if(goal){document.getElementById('goalInput').value=goal.text||'';document.getElementById('goalDate').value=goal.date||'';document.getElementById('goalStatus').value=goal.status||'これから';showGoal(goal)}
+function showGoal(g){document.getElementById('goalDisplay').innerHTML='<b>🎀 '+escapeHTML(g.text||'目標')+'</b><p>期限：'+(g.date||'未設定')+' ／ 状態：'+escapeHTML(g.status||'これから')+'</p>'}
+function escapeHTML(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.getElementById('saveGoal').onclick=()=>{const g={text:document.getElementById('goalInput').value.trim(),date:document.getElementById('goalDate').value,status:document.getElementById('goalStatus').value};if(!g.text){document.getElementById('goalDisplay').innerHTML='<b>目標を書いてね ♡</b>';return}localStorage.setItem('y2k-goal',JSON.stringify(g));showGoal(g)};
+// Photo album stores resized copies locally to reduce storage use.
+const photoKey='y2k-photo-album';let photos=JSON.parse(localStorage.getItem(photoKey)||'[]');const album=document.getElementById('photoAlbum');
+function renderPhotos(){album.innerHTML='';photos.forEach((src,i)=>{const box=document.createElement('div');box.style.cssText='background:#fff;border:2px solid #f3a5df;border-radius:14px;padding:6px';const img=document.createElement('img');img.src=src;img.alt='アルバム写真';img.style.cssText='width:100%;aspect-ratio:1;object-fit:cover;border-radius:9px';const del=document.createElement('button');del.textContent='REMOVE';del.style.cssText='width:100%;margin-top:6px;font-size:11px;padding:6px';del.onclick=()=>{photos.splice(i,1);localStorage.setItem(photoKey,JSON.stringify(photos));renderPhotos()};box.append(img,del);album.append(box)})}
+renderPhotos();document.getElementById('photoInput').addEventListener('change',async e=>{for(const file of [...e.target.files]){if(!file.type.startsWith('image/'))continue;const data=await new Promise(resolve=>{const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const canvas=document.createElement('canvas');const scale=Math.min(1,900/Math.max(img.width,img.height));canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);resolve(canvas.toDataURL('image/jpeg',.72))};img.src=reader.result};reader.readAsDataURL(file)});photos.push(data)}try{localStorage.setItem(photoKey,JSON.stringify(photos));renderPhotos()}catch(err){photos.pop();alert('保存容量がいっぱいみたい 写真を少なめにして試してね')}e.target.value=''});
+
+
+// Health logs and simple 7-day trend charts
+const healthKey='y2k-health-log-'+today.toISOString().slice(0,10);
+let health=JSON.parse(localStorage.getItem(healthKey)||'{}');
+document.getElementById('sleepHours').value=health.sleep||'';
+document.getElementById('wellness').value=health.wellness||'';
+document.getElementById('healthMemo').value=health.memo||'';
+document.getElementById('saveHealth').onclick=()=>{
+ const entry={sleep:document.getElementById('sleepHours').value,wellness:document.getElementById('wellness').value,memo:document.getElementById('healthMemo').value};
+ localStorage.setItem(healthKey,JSON.stringify(entry));
+ document.getElementById('healthSaved').textContent='今日の健康記録を保存したよ ♡';
+ drawHealthCharts();
+};
+function getDayKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function drawMiniChart(id,values,label,maxValue){
+ const c=document.getElementById(id),ctx=c.getContext('2d'),w=c.clientWidth||320,h=180,dpr=window.devicePixelRatio||1;
+ c.width=w*dpr;c.height=h*dpr;ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
+ const pad={l:34,r:8,t:14,b:28},cw=w-pad.l-pad.r,ch=h-pad.t-pad.b;
+ ctx.strokeStyle='#efd4e9';ctx.lineWidth=1;
+ for(let i=0;i<=4;i++){let y=pad.t+ch*i/4;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.fillStyle='#987b98';ctx.font='10px sans-serif';ctx.fillText(Math.round(maxValue*(1-i/4)),3,y+3)}
+ const gap=cw/7;
+ values.forEach((v,i)=>{if(v===null||v===''||!Number.isFinite(Number(v)))return;let x=pad.l+gap*i+gap*.2,bw=gap*.6,bh=Math.max(2,Number(v)/maxValue*ch),y=pad.t+ch-bh;ctx.fillStyle=i===6?'#ff65d8':'#65dcd5';ctx.beginPath();ctx.roundRect(x,y,bw,bh,5);ctx.fill();ctx.fillStyle='#765b79';ctx.font='10px sans-serif';ctx.fillText(['6日前','5日前','4日前','3日前','2日前','昨日','今日'][i],x-5,h-8)});
+}
+function drawHealthCharts(){
+ const steps=[],sleeps=[];
+ for(let i=6;i>=0;i--){let d=new Date();d.setDate(d.getDate()-i);let k=getDayKey(d),w=JSON.parse(localStorage.getItem('y2k-walk-'+k)||'{}'),h=JSON.parse(localStorage.getItem('y2k-health-log-'+k)||'{}');steps.push(w.steps||null);sleeps.push(h.sleep||null)}
+ drawMiniChart('stepsChart',steps,'歩数',Math.max(5000,...steps.map(Number).filter(Number.isFinite),1000));
+ drawMiniChart('sleepChart',sleeps,'睡眠',12);
+}
+drawHealthCharts();window.addEventListener('resize',drawHealthCharts);
+
+</script></body></html>
